@@ -1,0 +1,31 @@
+# Dependencies and generated frontend files
+**/node_modules/
+**/vendor/
+**/.expo/
+**/dist/
+**/build/
+**/.vite/
+
+# Local environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# PHPUnit and application caches
+**/.phpunit.cache/
+**/.phpunit.result.cache
+**/bootstrap/cache/*
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+**/storage/logs/*
+
+# Private uploads: documents, avatars, and similar user files
+**/storage/app/private/*
+!**/storage/app/private/.gitkeep
+
+# Local log and operating system files
+*.log
+Thumbs.db
+.DS_Store

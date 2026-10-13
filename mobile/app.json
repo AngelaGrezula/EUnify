@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "EUnify",
+    "slug": "eunify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "EUnify uses the camera to scan the attendance QR code displayed by the event organizer.",
+        "NSLocationWhenInUseUsageDescription": "EUnify checks your location only at the moment you check in, and only when the organizer has enabled a venue location check."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "package": "ph.edu.mseuf.eunify"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow EUnify to scan the organizer's attendance QR code."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "EUnify uses your location only during check-in."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#6B1414",
+          "image": "./assets/eunify_icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "icon": "./assets/eunify_icon.png"
+  }
+}

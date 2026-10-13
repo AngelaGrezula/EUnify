@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-neutralbg text-[#241B18] antialiased; }
+
+/*
+ * #18 - dark mode previously toggled the `dark` class but nothing responded to
+ * it, because no component carried dark: variants. Styling the shared component
+ * classes here makes the toggle work across every screen without touching each
+ * page individually.
+ */
+.dark body            { @apply bg-[#17120F] text-[#EDE7E3]; }
+.dark .eu-card        { @apply bg-[#221B17] border-[#3A2E28]; }
+.dark .eu-btn-ghost   { @apply bg-[#221B17] border-[#3A2E28] text-[#EDE7E3] hover:bg-[#2C231E]; }
+.dark .eu-input       { @apply bg-[#1C1613] border-[#3A2E28] text-[#EDE7E3] placeholder-[#7A6A61]; }
+.dark .eu-label       { @apply text-[#C6B9B1]; }
+.dark table thead     { @apply bg-[#1C1613] text-[#C6B9B1]; }
+.dark table tr        { @apply border-[#3A2E28]; }
+.dark header          { @apply bg-[#221B17] border-[#3A2E28]; }
+.dark .border         { border-color: #3A2E28; }
+.dark .bg-white       { background-color: #221B17; }
+.dark .bg-gray-50     { background-color: #1C1613; }
+.dark .text-gray-500,
+.dark .text-gray-600,
+.dark .text-gray-700  { color: #C6B9B1; }
+
+@layer components {
+  .eu-card   { @apply bg-white rounded-card shadow-card; }
+  .eu-btn    { @apply px-4 py-2 rounded-lg font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed; }
+  .eu-btn-primary { @apply eu-btn bg-maroon text-white hover:bg-maroon-light; }
+  .eu-btn-ghost   { @apply eu-btn bg-white border border-gray-300 hover:bg-gray-50; }
+  .eu-input  { @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-maroon/40; }
+  .eu-label  { @apply block text-sm font-medium mb-1 text-gray-700; }
+  .eu-pill   { @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold; }
+}

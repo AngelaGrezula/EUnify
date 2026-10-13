@@ -1,0 +1,16 @@
+/vendor
+
+# NOTE: composer.lock is deliberately NOT ignored.
+# Commit it after the first `composer update` so every machine installs
+# the identical verified dependency set via `composer install`.
+/node_modules
+.env
+.phpunit.result.cache
+/storage/*.key
+/storage/app/private/*
+!/storage/app/private/.gitkeep
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*

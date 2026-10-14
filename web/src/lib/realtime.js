@@ -127,7 +127,7 @@ async function connect() {
       ])
       const env = import.meta.env
       const scheme = env.VITE_REVERB_SCHEME || 'http'
-      const viaViteProxy = true
+      const viaViteProxy = env.VITE_REVERB_VIA_VITE_PROXY === 'true'
       const pageUsesTLS = window.location.protocol === 'https:'
       const pagePort = Number(
         window.location.port || (pageUsesTLS ? 443 : 80)
